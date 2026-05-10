@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/svg+xml" href="./IMG/favicon.svg" />
+    <!-- Libreria iconos web https://ionicons...-->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+
+    <link rel="stylesheet" href="./CSS/style.css">
+    <title>Currículum</title>
+    <!-- jQuery para menú hamburguesa -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script>
+        $(function() {
+            $(".menu-icon").click(function() {
+                $(".navbar").toggle();
+            });
+            $(window).resize(function() {
+                var anchura = $(this).width();
+                if (anchura > 992) {
+                    $(".navbar").show();
+                }
+            });
+        });
+    </script>
+</head>
+<body>
+ 
+   <header>
+       <a href="#" class="logo">Andy Llanos</a>
+            <span class="menu-icon"><ion-icon name="menu-outline"></ion-icon></span>
+       <ul class="navbar">
+            <li>
+                <a href="./index.html">¿Quién soy?</a>
+            </li>
+           
+            <li>
+                <a href="./cv.html">CV</a>
+            </li>
+           
+            <li>
+                <a href="./proyectos.html">Proyectos destacados</a>
+            </li>
+            
+            <li>
+                <a href="./contacto.html">Contacto</a>
+            </li>
+        </ul>
+    </header> 
+    
+    
+    <div class="cv-page">
+
+        <div class="cv-titulo">
+            <h1>Currículum <span>Vitae</span></h1>
+            <p>Andy Llanos · Técnico en ASIR · Futuro Especialista en Ciberseguridad</p>
+        </div>
+
+        <!-- EDUCACIÓN -->
+        <div class="timeline-seccion">
+            <h2><ion-icon name="school-outline"></ion-icon> Educación</h2>
+            <div class="timeline">
+
+                <div class="tl-item izquierda">
+                    <div class="tl-fecha">2025 – Actualidad</div>
+                    <h3>CFGS ASIR</h3>
+                    <h4>Administración de Sistemas Informáticos en Red</h4>
+                    <p>Formación en redes, servidores, virtualización, seguridad y administración de sistemas Linux/Windows.</p>
+                </div>
+
+                <div class="tl-item derecha">
+                    <div class="tl-fecha">2022 – 2024</div>
+                    <h3>Bachillerato Tecnológico</h3>
+                    <h4>IES Matias Bravo</h4>
+                    <p>Especialidad en ciencias y tecnología con enfoque en informática y matemáticas.</p>
+                </div>
+
+                <div class="tl-item izquierda">
+                    <div class="tl-fecha">2018 – 2022</div>
+                    <h3>ESO</h3>
+                    <h4>IES Valle del Miro</h4>
+                    <p>Educación Secundaria Obligatoria.</p>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- EXPERIENCIA -->
+        <div class="timeline-seccion">
+            <h2><ion-icon name="briefcase-outline"></ion-icon> Experiencia</h2>
+            <div class="timeline">
+
+                <div class="tl-item izquierda">
+                    <div class="tl-fecha">2026 – Actualidad</div>
+                    <h3>Desarrollador Full-Stack</h3>
+                    <h4>CFI Llanos · Proyecto propio</h4>
+                    <p>Sistema de gestión de servicios técnicos HVAC. Backend Django + app React Native + notificaciones Firebase.</p>
+                </div>
+
+                <div class="tl-item derecha">
+                    <div class="tl-fecha">2025</div>
+                    <h3>Proyecto Packet Tracer</h3>
+                    <h4>Diseño de redes · Formación</h4>
+                    <p>Diseño y simulación de infraestructuras de red complejas con Cisco Packet Tracer.</p>
+                </div>
+
+                <div class="tl-item izquierda">
+                    <div class="tl-fecha">2025</div>
+                    <h3>Administración NAGIOS + osTicket</h3>
+                    <h4>Monitorización y soporte · Formación</h4>
+                    <p>Implementación de sistema de monitorización de hosts y gestión de tickets de soporte.</p>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- HABILIDADES -->
+        <div class="timeline-seccion">
+            <h2><ion-icon name="code-slash-outline"></ion-icon> Habilidades</h2>
+            <div class="skills-grid">
+                <span class="skill-tag">Linux</span>
+                <span class="skill-tag">Windows Server</span>
+                <span class="skill-tag">Redes TCP/IP</span>
+                <span class="skill-tag">React Native</span>
+                <span class="skill-tag">Python</span>
+                <span class="skill-tag">Django</span>
+                <span class="skill-tag">HTML / CSS</span>
+                <span class="skill-tag">MySQL</span>
+                <span class="skill-tag">Docker</span>
+                <span class="skill-tag">AWS / Google Cloud</span>
+                <span class="skill-tag">Firebase</span>
+                <span class="skill-tag">Git / GitHub</span>
+                <span class="skill-tag">Ciberseguridad</span>
+                <span class="skill-tag">PT1</span>
+                <span class="skill-tag">Hardening</span>
+                <span class="skill-tag">SAL2</span>
+            </div>
+        </div>
+
+        <!-- BOTÓN DESCARGA -->
+        <a href="./CV/Currículum_Vitae_AndyLlanos.pdf" download class="btn-descarga">
+            <ion-icon name="download-outline"></ion-icon> Descargar CV en PDF
+        </a>
+
+    </div>
+    
+</body>
+</html>

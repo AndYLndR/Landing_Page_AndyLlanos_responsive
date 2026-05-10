@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/svg+xml" href="./IMG/favicon.svg" />
+    <!-- Libreria iconos web https://ionicons...-->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+
+    <link rel="stylesheet" href="./CSS/style.css">
+    <title>Proyectos</title>
+    <!-- jQuery para menú hamburguesa -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script>
+        $(function() {
+            $(".menu-icon").click(function() {
+                $(".navbar").toggle();
+            });
+            $(window).resize(function() {
+                var anchura = $(this).width();
+                if (anchura > 992) {
+                    $(".navbar").show();
+                }
+            });
+        });
+    </script>
+</head>
+<body>
+   <header>
+       <a href="#" class="logo">Andy Llanos</a>
+            <span class="menu-icon"><ion-icon name="menu-outline"></ion-icon></span>
+       <ul class="navbar">
+            <li>
+                <a href="./index.html">¿Quién soy?</a>
+            </li>
+           
+            <li>
+                <a href="./cv.html">CV</a>
+            </li>
+           
+            <li>
+                <a href="./proyectos.html">Proyectos destacados</a>
+            </li>
+            
+            <li>
+                <a href="./contacto.html">Contacto</a>
+            </li>
+        </ul>
+    </header>
+
+    <div class="ContProyectos">
+        <!--PRIMEROO-->
+        <div class="card">
+            <!--parte delantera de nuestra carta-->
+            <div class="face front">
+                <img src="./IMG/redes.png" alt="">
+                <h3>Packet-Tracer</h3>
+            </div>
+
+            <!--parte trasera de nuestra carta-->
+            <div class="face back">
+                <h3>Topología de red empresarial</h3>
+                <p>Este proyecto muestra la conexión entre diferentes departamentos, servidores, routers, switches, dispositivos inalámbricos y una sucursal.<br> El objetivo fue representar cómo se organiza una red corporativa para permitir la comunicación interna, la conexión entre sedes y la gestión de servicios como internet, correo, DNS y DHCP.</p>
+                <div class="link"><a href="#">Redes</a></div>
+                
+            </div>
+        </div>
+
+        <!--Segundoo-->
+        <div class="card">
+            <!--parte delantera de nuestra carta-->
+            <div class="face front">
+                <img src="./IMG/nagios.png" alt="">
+                <h3>NAGIOS</h3>
+            </div>
+
+            <!--parte trasera de nuestra carta-->
+            <div class="face back">
+                <h3>Monitorización de sistemas y servicios</h3>
+                <p>
+                    Implementación de Nagios para supervisar el estado de equipos,
+                    servidores y servicios de red. El proyecto permite detectar caídas,
+                    comprobar disponibilidad, visualizar alertas y controlar recursos
+                    como CPU, memoria, disco y conectividad mediante ICMP, HTTP, SSH
+                    u otros servicios.
+                </p>
+                <div class="link"><a href="#">ISO</a></div>
+                
+            </div>
+        </div>   
+        
+        <!--Tercero!!-->
+
+        <div class="card">
+            <!--parte delantera de nuestra carta-->
+            <div class="face front">
+                <img src="./IMG/osTicket.jpg" alt="">
+                <h3>osTicket</h3>
+            </div>  
+
+            <!--parte trasera de nuestra carta-->
+            <div class="face back">
+                <h3>Sistema de gestión de tickets</h3>
+                <p>
+                    Instalación y configuración de osTicket como plataforma de soporte
+                    técnico. El proyecto permite registrar incidencias, asignarlas a
+                    agentes, organizar departamentos, establecer prioridades y realizar
+                    seguimiento de solicitudes hasta su resolución, simulando un entorno
+                    real de atención al usuario.
+                </p>
+                <div class="link"><a href="#">ISO</a></div>
+                
+            </div>
+        </div>
+
+        <!--SEGUNDO FILA-->
+        <!--PRIMEROO-->
+        <div class="card">
+            <!--parte delantera de nuestra carta-->
+            <div class="face front">
+                <img src="./IMG/Hardware_pc.jpg" alt="">
+                <h3>PC</h3>
+            </div>
+
+            <!--parte trasera de nuestra carta-->
+            <div class="face back">
+                <h3>Montaje y configuración de un equipo</h3>
+                 <p>
+                    Proyecto centrado en el ensamblaje de un ordenador de sobremesa,
+                    identificando e instalando componentes como placa base, procesador,
+                    memoria RAM, tarjeta gráfica, fuente de alimentación, almacenamiento,
+                    sistema de refrigeración y caja. 
+                    El objetivo fue comprender la función de cada componente, su conexión
+                    correcta y las bases del mantenimiento físico de un equipo, además de su mantenimiento.
+                </p>
+                <div class="link"><a href="#">Hardware</a></div>
+                
+            </div>
+        </div>
+
+        <!--Segundoo-->
+        <div class="card">
+            <!--parte delantera de nuestra carta-->
+            <div class="face front">
+                <img src="./IMG/mysql.jpg" alt="">
+                <h3>Base de Datos</h3>
+            </div>
+
+            <!--parte trasera de nuestra carta-->
+            <div class="face back">
+                <h3>Diseño y gestión de bases de datos</h3>
+                <p>
+                    Proyecto enfocado en la creación y administración de una base de datos
+                    relacional con MySQL. Se diseñaron tablas, relaciones, claves primarias
+                    y claves foráneas, además de realizar consultas SQL para insertar,
+                    modificar, eliminar y consultar información de forma estructurada.
+                    También se trabajó con vistas, procedimientos almacenados, funciones
+                    y triggers para automatizar procesos, reutilizar consultas y mejorar
+                    la gestión de los datos.
+                </p>
+                <div class="link"><a href="#">MYSQL</a></div>
+                
+            </div>
+        </div>   
+        
+        <!--Tercero!!-->
+
+        <div class="card">
+            <!--parte delantera de nuestra carta-->
+            <div class="face front">
+                <img src="./IMG/cloud.png" alt="">
+                <h3>Cloud</h3>
+            </div>  
+
+            <!--parte trasera de nuestra carta-->
+            <div class="face back">
+                <h3>Servicios en la nube con AWS y Google Cloud</h3>
+                <p>
+                    Proyecto enfocado en el uso de plataformas cloud como AWS y Google Cloud.
+                    Se trabajó con la creación y configuración de servicios en la nube,
+                    almacenamiento, máquinas virtuales, redes, seguridad básica y gestión
+                    de recursos. El objetivo fue comprender cómo desplegar, administrar y
+                    conectar servicios cloud en entornos reales.
+                </p>
+                <div class="link"><a href="#">Fundamentos en la Nube</a></div>
+                
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
